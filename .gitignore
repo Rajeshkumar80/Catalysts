@@ -13,6 +13,7 @@ build/
 venv/
 .venv/
 env/
+backend/.venv/
 .env/
 
 # Environment variables — NEVER commit real keys
